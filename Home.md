@@ -6,9 +6,9 @@
 ***
 ### **Integrantes**
 
-* **Keslerth Calderón**
+* **Keslerth Calderón Artavia**
 
-* **Angelo Medina**
+* **Angelo Medina Guerrero**
 
 * **Katherine Tuz Carrillo**
 
