@@ -9,3 +9,4 @@
 * [Protocolos OSPF e IGRP](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Protocolos-OSPF-e-IGRP)
 * [Fortalezas de los algoritmos](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Fortalezas-de-los-algoritmos)
 * [Ejemplo de implementación de algoritmos](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Ejemplo-de-implementación-de-algoritmos)
+* [Posibles usos de los protocolos](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Posibles-usos-de-los-protocolos)
