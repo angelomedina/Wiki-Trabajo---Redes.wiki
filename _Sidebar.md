@@ -7,3 +7,4 @@
 **Protocolos de enrutamiento**
 
 * [Protocolos OSPF e IGRP](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Protocolos-OSPF-e-IGRP)
+* [Fortalezas de los algoritmos](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Fortalezas-de-los-algoritmos)
