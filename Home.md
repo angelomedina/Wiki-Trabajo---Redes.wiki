@@ -1,30 +1,16 @@
-Welcome to the Wiki-Trabajo---Redes wiki!
+
+# **Protocolos de enrutamiento**
+***
+//Pendiente descripción del trabajo
 
 ***
-
-### **Tecnológico de Costa Rica**
-
-**Campus Tecnológico Local San Carlos**
-
-
-### **Unidad de Computación**
-
-
-
-**Redes**
-
-**Protocolos de enrutamiento**
-
 ### **Integrantes**
 
-**Keslerth**
+* **Keslerth Calderón**
 
-**Angelo**
+* **Angelo Medina**
 
-**Katherine**
+* **Katherine Tuz Carrillo**
 
-
-
-### **Agosto, 2019**
 
 ***
