@@ -1,9 +1,9 @@
 **Wiki**
 
 * [Home](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Home)
-* [Contenido]
-* [Índice]
+* [Contenido](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Contenido)
+* [Índice](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Índice)
 
 **Protocolos de enrutamiento**
 
-* [Protocolos OSPF e IGRP]
+* [Protocolos OSPF e IGRP](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Protocolos OSPF e IGRP)
