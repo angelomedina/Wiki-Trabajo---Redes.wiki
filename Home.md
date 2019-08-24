@@ -3,7 +3,7 @@
 
 ### **Tecnológico de Costa Rica**
 
-**Campus Tecnológico Local Sede San Carlos**
+**Campus Tecnológico Local San Carlos**
 
 
 ### **Unidad de Computación**
