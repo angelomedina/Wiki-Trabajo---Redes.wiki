@@ -1,4 +1,4 @@
-## Protocolo OSPF con packet tracer
+## Protocolo OSPF con Packet Tracer
 text
-## Protocolo IGRP con packet tracer
+## Protocolo IGRP con Packet Tracer
 text
