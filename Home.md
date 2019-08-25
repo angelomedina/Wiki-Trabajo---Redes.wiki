@@ -9,7 +9,7 @@ Esta Wiki enfoca el funcionamiento las redes, donde se explican los protocolos _
 
 * **Keslerth Calderón Artavia**
 
-* **Angelo Medina Guerrero**
+* **Angelo Guerrero Medina**
 
 * **Katherine Tuz Carrillo**
 
