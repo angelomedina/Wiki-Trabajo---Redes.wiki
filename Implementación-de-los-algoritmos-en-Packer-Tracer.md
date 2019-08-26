@@ -1,6 +1,11 @@
 ## Protocolo OSPF con Packet Tracer
 
-![Esquema OSPF](https://todopacketracer.com/2011/07/28/configurar-ospf/)
+### 1. Crear la la estructura
+
+![Esquema OSPF](https://raw.githubusercontent.com/angelomedina/Wiki-Trabajo---Redes/master/Screenshot_2.png)
+
+### 2. Habilitar 3 puertos de ethernet para cada router
+
 
 ## Protocolo EIGRP con Packet Tracer
 text
