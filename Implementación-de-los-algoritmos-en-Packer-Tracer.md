@@ -11,7 +11,7 @@
 ### 3. Crear las ip por cada interface 
 ![Interface OSPF](https://raw.githubusercontent.com/angelomedina/Wiki-Trabajo---Redes/master/interface.png)
 
-### 4. Habilitar el protocolo OSPF por ip asociada al router
+### 4. Habilitar el protocolo OSPF por ip asociada al router (por cada router)
 ![Interface OSPF](https://raw.githubusercontent.com/angelomedina/Wiki-Trabajo---Redes/master/protocolo%20ospf.png)
 ## Protocolo EIGRP con Packet Tracer
 text
