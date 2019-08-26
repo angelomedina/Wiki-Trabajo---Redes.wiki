@@ -6,11 +6,12 @@
 
 ### 2. Habilitar 3 puertos de ethernet para cada router
 
-![Esquema OSPF](https://raw.githubusercontent.com/angelomedina/Wiki-Trabajo---Redes/master/ethernet.png)
+![Ethernet OSPF](https://raw.githubusercontent.com/angelomedina/Wiki-Trabajo---Redes/master/ethernet.png)
 
-### 3. Crear las ip por cada interface de cada router
+### 3. Crear las ip por cada interface 
+![Interface OSPF](https://raw.githubusercontent.com/angelomedina/Wiki-Trabajo---Redes/master/interface.png)
 
-
-
+### 4. Habilitar el protocolo OSPF por ip asociada al router
+![Interface OSPF](https://raw.githubusercontent.com/angelomedina/Wiki-Trabajo---Redes/master/protocolo%20ospf.png)
 ## Protocolo EIGRP con Packet Tracer
 text
