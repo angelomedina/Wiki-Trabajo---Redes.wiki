@@ -55,3 +55,4 @@ Se caracteriza por contar con tres tipos de conexiones y redes, estas son:
 En este [documento](https://www.cisco.com/c/es_mx/support/docs/ip/open-shortest-path-first-ospf/7039-1.pdf) se detalla más información sobre el protocolo OSPF.
 
 ## Cuadro comparativo: Protocolos IGRP y OSPF
+![](https://github.com/angelomedina/Wiki-Trabajo---Redes/blob/master/cuadroComparativoProtocolos.png)
