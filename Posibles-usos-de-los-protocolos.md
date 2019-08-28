@@ -2,7 +2,7 @@
 * [Ejemplo 1](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Posibles-usos-de-los-protocolos/#ejemplo-1)
 * [Ejemplo 2](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Posibles-usos-de-los-protocolos/#ejemplo-2)
 
-Estos protocolos pueden ser usados en su mayoría por compañías que ofreces servicios de internet, por ejemplo; ICE, Coopelesca, Cabletica, Movistar, Claro y estas por mencionar algunas. Esto por el simple hecho que deben crear redes grandes para distritos, cantones, provincias y hasta países y un buen uso de estas puede facilitar mucha configuración manual y hasta seguridad si se implementa de la mejor manera.
+Estos protocolos pueden ser usados en su mayoría por compañías que ofrecen servicios de internet, por ejemplo; ICE, Coopelesca, Cabletica, Movistar, Claro y estas por mencionar algunas. Esto por el simple hecho que deben crear redes grandes para distritos, cantones, provincias y hasta países y un buen uso de estas puede facilitar mucha configuración manual y hasta seguridad si se implementa de la mejor manera.
 
 ## Ejemplo 1
 Este puede ser un ejemplo de una Red del ICE:
