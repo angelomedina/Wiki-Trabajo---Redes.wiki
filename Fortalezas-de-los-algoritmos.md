@@ -22,3 +22,6 @@ Algunas de las fortalezas de este algoritmo son:
 * Permite la autenticación de enrutamiento mediante diferentes métodos de autenticación de contraseñas.
 * Tiene la capacidad de segmentar la red de manera más lógica. 
 * Es capaz de adaptarse con facilidad a los cambios de las topologías.
+
+[⬅️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Protocolos-OSPF-e-IGRP) Atrás| Continuar[➡️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Ejemplo-de-implementación-de-algoritmos)
+--- | ---
