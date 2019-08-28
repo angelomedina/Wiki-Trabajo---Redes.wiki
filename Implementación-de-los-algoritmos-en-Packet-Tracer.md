@@ -25,4 +25,8 @@
 ### 6. Ejemplo de [OSPF](https://github.com/angelomedina/Wiki-Trabajo---Redes/blob/master/Algoritmo%20OSPF.pkt)
 
 ## Protocolo EIGRP con Packet Tracer
-text
+Tabla de redes
+
+Atrás[⬅️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Implementación-de-los-algoritmos-en-Packet-Tracer) Continuar[➡️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Referencias)
+
+Introducción [↩️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Home) 
