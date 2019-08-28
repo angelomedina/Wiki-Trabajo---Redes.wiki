@@ -33,7 +33,7 @@ Algunos protocolos de enrutamiento dinámico son:
 ***
 # Protocolos
 
-![](https://github.com/angelomedina/Wiki-Trabajo---Redes/blob/master/conceptoProtocolo.PNG)
+Es un conjunto de reglas usadas por un router para comunicarse y compartir información de enrutamiento con otros router.
 
 ## Protocolo IGRP
 Son conocidos como protocolos de vector-distancia.
