@@ -56,3 +56,7 @@ En este [documento](https://www.cisco.com/c/es_mx/support/docs/ip/open-shortest-
 
 ## Cuadro comparativo: Protocolos IGRP y OSPF
 ![](https://github.com/angelomedina/Wiki-Trabajo---Redes/blob/master/cuadroComparativoProtocolos.png)
+
+
+[⬅️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki) Atrás| Continuar[➡️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Fortalezas-de-los-algoritmos)
+--- | ---
