@@ -1,7 +1,7 @@
 ![](https://github.com/angelomedina/Wiki-Trabajo---Redes/blob/master/PROTOCOLOS%20DE%20ENRUTAMIENTO.png)
-# **Protocolos de Enrutamiento Dinámico**
+# **Protocolos de Enrutamiento**
 ***
-Esta Wiki esta enfocada la explicación del funcionamiento del enrutamiento dinámico, más específicamente en los protocolos _OSPF_ e _IGRP_, también se mencionan fortalezas que tiene cada uno de estos protocolos y uno frente al otro, también se dará un ejemplo de cada uno de ellos para entender en que ambiente podrían funcionar mejor, además algunos ejemplos en los que puede ser útil el enrutamiento dinámico y además unos ejemplos de como implementar estos protocolos usando packet tracer.
+Esta Wiki esta enfocada la explicación del funcionamiento del enrutamiento, más específicamente en los protocolos _OSPF_ e _IGRP_, también se mencionan fortalezas que tiene cada uno de estos protocolos, también se dará un ejemplo de cada uno de ellos para entender en que ambiente podrían funcionar mejor, además algunos ejemplos en los que puede ser útil el enrutamiento dinámico y además unos ejemplos de como implementar estos protocolos usando packet tracer.
 ***
 ### **Integrantes**
 
