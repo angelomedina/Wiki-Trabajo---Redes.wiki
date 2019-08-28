@@ -1,13 +1,13 @@
 
 ***
-### Protocolos OSPF e IGRP                                     
+* ### Protocolos OSPF e IGRP                                     
 
-### Fortalezas de los algoritmos
+* ### Fortalezas de los algoritmos
 
-### Ejemplo de implementación de algoritmos
+* ### Ejemplo de implementación de algoritmos
 
-### Posibles usos de los protocolos
+* ### Posibles usos de los protocolos
 
-### Implementación de los algoritmos en Packet Tracer
+* ### Implementación de los algoritmos en Packet Tracer
 
 ***
