@@ -1,11 +1,6 @@
-**Wiki**
+**Wiki Enrutamiento Dinámico**
 
-* [Home](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Home)
-* [Contenido](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Contenido)
-* [Índice](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Índice)
-
-**Protocolos de enrutamiento**
-
+* [Introducción](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Home)
 * [Protocolos OSPF e IGRP](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Protocolos-OSPF-e-IGRP)
 * [Fortalezas de los algoritmos](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Fortalezas-de-los-algoritmos)
 * [Ejemplo de implementación de algoritmos](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Ejemplo-de-implementación-de-algoritmos)
