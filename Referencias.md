@@ -8,6 +8,6 @@
 * todopacketracer.com (2011-2013).Configurar OSPF. Recuperado 26 de agosto del 2019 de https://todopacketracer.com/2011/07/28/configurar-ospf/
 * Tommaso, L. D. (s.f.). Ruteo. Obtenido de https://www.mikroways.net/2010/09/05/ruteo-estatico-frente-a-ruteo-dinamico/
 
-Atrás[⬅️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Implementación-de-los-algoritmos-en-Packet-Tracer) |
+[⬅️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Implementación-de-los-algoritmos-en-Packet-Tracer)Atrás |
 Introducción [↩️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Home)
 --- | ---
