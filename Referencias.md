@@ -1,5 +1,3 @@
-## _pendiente_
-## _//ponerlas en orden alfabético_
 
 * Álvarez, C. A. (s.f.). Protocolo IGRP. Obtenido de http://carlos-ceron.blogspot.com/2009/10/protocolo-igrp.html
 * Autodesk (2019). How to Give a Static IP to Devices in CISCO PACKET TRACER. Recuperado 26 de agosto del 2019 de https://www.instructables.com/id/How-to-Give-a-Static-IP-to-Devices-in-CISCO-PACKET/
