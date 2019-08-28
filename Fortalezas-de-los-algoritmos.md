@@ -8,7 +8,7 @@ En el siguiente [documento](http://www.profesores.frc.utn.edu.ar/sistemas/ingsan
 # IGRP
 Algunas de las fortalezas de este algoritmo son:
 * Las redes están libres de bucles.
-* Existe direccionamiento multicast (qes) para actualizaciones.
+* Existe direccionamiento multicast (método para comunicaciones _uno a muchos_ y _muchos a muchos_) para actualizaciones.
 * Brinda soporte para diferentes tecnologías.
 * Utiliza muy poco el ancho de banda.
 * Su configuración es sencilla.
@@ -21,3 +21,11 @@ Algunas de las fortalezas de este algoritmo son:
 * Tiene mejor rendimiento que el protocolo RIP.
 * Permite un mejor balanceo de carga.
 * Permite la autenticación de enrutamiento mediante diferentes métodos de autenticación de contraseñas.
+
+
+# OSPF
+Algunas fortalezas del algoritmo OSPF son:
+* Tiene la capacidad de segmentar la red de manera más lógica. 
+* Cada enrutador participante tiene un _estado de enlace_ con la base de datos.
+* Es capaz de adaptarse con facilidad a los cambios de las topologías.
+* Soporta VLSM o CIDR.
