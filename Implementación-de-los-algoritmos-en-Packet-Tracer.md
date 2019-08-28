@@ -27,5 +27,5 @@
 ## Protocolo EIGRP con Packet Tracer
 Tabla de redes
 
-Atrás[⬅️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Posibles-usos-de-los-protocolos)| Continuar[➡️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Referencias)
+[⬅️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Posibles-usos-de-los-protocolos) Atrás| Continuar[➡️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Referencias)
 --- | ---
