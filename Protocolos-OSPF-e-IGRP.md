@@ -32,8 +32,23 @@ Algunos protocolos de enrutamiento dinámico son:
 
 ***
 # Protocolos
+//¿q es protocolo
 
 ## Protocolo IGRP
+Son conocidos como IGRP o protocolos de vector-distancia.
+Este protocolo posee la característica de que se puede configurar para utilizar una combinación de variables para calcular una métrica compuesta. 
+Las variables incluyen un ancho de banda, retardo, carga y confiabilidad.
 
+Los routers que usan estos deben enviar toda o parte de su tabla de enrutamiento en un mensaje de actualización de enrutamiento, a intervalos regulares y a cada uno de sus routers vecinos. Conforme se propaga la información de enrutamiento por toda la red, los routers realizan funciones como identificar nuevos destinos y conocer las fallas.
+
+El siguiente [video](https://www.youtube.com/watch?v=YF1MeoQv6p0) muestra una explicación sobre cómo opera este tipo de protocolo.
 
 ## Protocolo OSPF
+Suele ser utilizado para distribuir la información de ruteo dentro de un solo sistema autónomo, donde encuentra la trayectoria más corta de un dispositivo de encaminamiento hacia los demás.
+
+Se caracteriza por contar con tres tipos de conexiones y redes, estas son:
+* Redes multiacceso con difusión (la mayoría son de redes LAN).
+* Redes multiacceso sin difusión (la mayoría son de redes WAN).
+* Líneas punto a punto entre dos dispositivos.
+
+En este [documento](https://www.cisco.com/c/es_mx/support/docs/ip/open-shortest-path-first-ospf/7039-1.pdf) se detalla más información sobre el protocolo OSPF.
