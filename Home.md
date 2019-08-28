@@ -11,3 +11,5 @@ Esta Wiki está enfocada en la explicación del funcionamiento del enrutamiento,
 
 * <img src="https://avatars2.githubusercontent.com/u/22206190?s=460&v=4" width="30" height="30"/> **Katherine Tuz Carrillo** [@katKankin](https://github.com/katKankin)
 ***
+
+Continuar[➡️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Fortalezas-de-los-algoritmos)
