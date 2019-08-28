@@ -15,17 +15,10 @@ Algunas de las fortalezas de este algoritmo son:
 
 # OSPF
 Algunas de las fortalezas de este algoritmo son:
-* Basado en algoritmo de ruta más corta.
 * Su configuración es sencilla.
 * Calcula la ruta más corta libre de bucles.
 * Tiene mejor rendimiento que el protocolo RIP.
 * Permite un mejor balanceo de carga.
 * Permite la autenticación de enrutamiento mediante diferentes métodos de autenticación de contraseñas.
-
-
-# OSPF
-Algunas fortalezas del algoritmo OSPF son:
 * Tiene la capacidad de segmentar la red de manera más lógica. 
-* Cada enrutador participante tiene un _estado de enlace_ con la base de datos.
 * Es capaz de adaptarse con facilidad a los cambios de las topologías.
-* Soporta VLSM o CIDR.
