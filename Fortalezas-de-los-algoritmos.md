@@ -6,8 +6,12 @@ Para la comunicación en el enrutamiento dinámico, se utilizan algoritmos para 
 En el siguiente [documento](http://www.profesores.frc.utn.edu.ar/sistemas/ingsanchez/Redes/Archivos/enrutam.asp#_Toc522523384) se mencionan propiedades de los algoritmos de enrutamiento. 
 
 # IGRP
-
-pendiente
+Algunas de las fortalezas de este algoritmo son:
+* Las redes están libres de bucles.
+* Existe direccionamiento multicast (qes) para actualizaciones.
+* Brinda soporte para diferentes tecnologías.
+* Utiliza muy poco el ancho de banda.
+* Su configuración es sencilla.
 
 # OSPF
 pendiente
