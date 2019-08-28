@@ -18,5 +18,7 @@
 
 ![Interface OSPF](https://raw.githubusercontent.com/angelomedina/Wiki-Trabajo---Redes/master/protocolo%20ospf.png)
 
+### 5. Habilitar el Gateway de cada pc
+
 ## Protocolo EIGRP con Packet Tracer
 text
