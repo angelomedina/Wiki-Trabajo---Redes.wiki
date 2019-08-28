@@ -10,3 +10,6 @@ Este puede ser un ejemplo de una Red del ICE:
 ## Ejemplo 2
 También podría ser una red más pequeña que quisiera utilizar estos protocolos por facilidad de configuración como lo puede ser una red entre una estación de policía, Municipalidad y un banco.
 ![parque CQ](https://i0.pngocean.com/files/160/551/663/computer-network-diagram-network-topology-wireless-internet-service-provider-others.jpg)
+
+[⬅️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Ejemplo-de-implementación-de-algoritmos) Atrás| Continuar[➡️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Implementación-de-los-algoritmos-en-Packet-Tracer)
+--- | ---
