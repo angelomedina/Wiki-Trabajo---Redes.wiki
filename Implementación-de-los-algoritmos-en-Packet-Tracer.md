@@ -22,7 +22,7 @@
 
 ![Interface OSPF](https://raw.githubusercontent.com/angelomedina/Wiki-Trabajo---Redes/master/gateway%20ospf.png)
 
-### 5. Ejemplo de OSPF 
+### 5. Ejemplo de [OSPF](https://github.com/angelomedina/Wiki-Trabajo---Redes/blob/master/Algoritmo%20OSPF.pkt)
 
 ## Protocolo EIGRP con Packet Tracer
 text
