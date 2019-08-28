@@ -27,4 +27,5 @@
 ## Protocolo EIGRP con Packet Tracer
 Tabla de redes
 
-Atrás[⬅️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Implementación-de-los-algoritmos-en-Packet-Tracer) Continuar[➡️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Referencias)
+Atrás[⬅️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Implementación-de-los-algoritmos-en-Packet-Tracer)| Continuar[➡️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Referencias)
+--- | ---
