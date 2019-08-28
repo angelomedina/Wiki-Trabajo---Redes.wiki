@@ -14,4 +14,10 @@ Algunas de las fortalezas de este algoritmo son:
 * Su configuración es sencilla.
 
 # OSPF
-pendiente
+Algunas de las fortalezas de este algoritmo son:
+* Basado en algoritmo de ruta más corta.
+* Su configuración es sencilla.
+* Calcula la ruta más corta libre de bucles.
+* Tiene mejor rendimiento que el protocolo RIP.
+* Permite un mejor balanceo de carga.
+* Permite la autenticación de enrutamiento mediante diferentes métodos de autenticación de contraseñas.
