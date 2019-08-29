@@ -54,7 +54,7 @@ PC4 | Fa0 | 192.168.4.5 | 255.255.255.0 | 192.168.4.1
 * Entramos a cada uno de los routers y configuramos sus interfaces. <img src="https://github.com/angelomedina/Wiki-Trabajo---Redes/blob/master/config_interfaces_Router.png?raw=true" width="500"/>
 * Configuramos el protocolo de enrutamiento dinámico, en este caso será EIGRP. <img src="https://github.com/angelomedina/Wiki-Trabajo---Redes/blob/master/config_routing.png?raw=true" width="500"/>
 * Esta configuración se efectuar en cada uno de las PC's y de los routers, una vez finalizado puede verificar que efectivamente hay conexión entre redes realizando un `ping`.
-
+* Puede descargar el ejemplo [aquí](https://github.com/angelomedina/Wiki-Trabajo---Redes/raw/master/Packet_eigrp.pkt)
 
 [⬅️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Posibles-usos-de-los-protocolos) Atrás| Continuar[➡️](https://github.com/angelomedina/Wiki-Trabajo---Redes/wiki/Referencias)
 --- | ---
